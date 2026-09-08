@@ -78,7 +78,7 @@ export function Hero() {
         className="pointer-events-none absolute inset-0 hidden md:block"
         style={{
           background:
-            "radial-gradient(480px circle at var(--mx) var(--my), color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%)",
+            "radial-gradient(480px circle at var(--mx) var(--my), color-mix(in srgb, var(--accent) 7%, transparent), transparent 70%)",
         }}
       />
 
@@ -136,7 +136,7 @@ export function Hero() {
                       <motion.span key={i} variants={wordVariants} className="relative inline-block mr-[0.28em]">
                         <span
                           aria-hidden
-                          className="absolute inset-0 -z-10 scale-150 rounded-full bg-accent opacity-30 blur-2xl"
+                          className="absolute inset-0 -z-10 scale-150 rounded-full bg-accent opacity-[0.16] blur-2xl"
                         />
                         <span className="text-accent">{w.accent}</span>
                       </motion.span>

@@ -19,7 +19,7 @@ export function Education() {
           <div className="relative h-full overflow-hidden rounded-xl border border-border bg-panel p-6 md:p-7">
             <span
               aria-hidden
-              className="absolute -top-24 -left-16 size-64 rounded-full opacity-[0.12] blur-3xl bg-accent"
+              className="absolute -top-24 -left-16 size-64 rounded-full opacity-[0.07] blur-3xl bg-accent"
             />
             <div className="relative flex items-start gap-4">
               <span className="shrink-0 grid place-items-center size-11 rounded-lg border border-accent/25 bg-accent/10 text-accent">

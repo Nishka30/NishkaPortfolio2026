@@ -7,12 +7,12 @@ export const contentType = "image/png";
 
 // Matches the site's dark palette in globals.css. Satori has no CSS variables,
 // so the tokens are inlined here.
-const BG = "#08090b";
-const PANEL = "#111318";
-const BORDER = "#262a33";
-const FG = "#e8eaed";
-const MUTED = "#9aa0ac";
-const ACCENT = "#22d3ee";
+const BG = "#11101a";
+const PANEL = "#191823";
+const BORDER = "#2b2938";
+const FG = "#f5f3fa";
+const MUTED = "#a8a5b5";
+const ACCENT = "#817aff";
 
 const chips = ["MCP tool registries", "Retrieval architecture", "Agent orchestration"];
 
@@ -40,7 +40,7 @@ export default function Image() {
             width: 900,
             height: 640,
             background: `radial-gradient(circle at 50% 50%, ${ACCENT}, transparent 62%)`,
-            opacity: 0.22,
+            opacity: 0.16,
             display: "flex",
           }}
         />

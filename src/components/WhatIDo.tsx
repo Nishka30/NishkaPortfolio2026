@@ -69,7 +69,7 @@ export function WhatIDo() {
                 {/* Tone-coloured wash so the strip reads as four distinct results. */}
                 <span
                   aria-hidden
-                  className="absolute inset-x-0 -top-20 h-32 opacity-20 blur-2xl"
+                  className="absolute inset-x-0 -top-20 h-32 opacity-[0.14] blur-2xl"
                   style={{ background: `radial-gradient(50% 100% at 50% 100%, ${color}, transparent)` }}
                 />
                 <p
