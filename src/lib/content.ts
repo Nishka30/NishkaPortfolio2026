@@ -6,7 +6,7 @@ export const profile = {
   title: "Associate Software Engineer",
   company: "Prolifics Corporation Ltd.",
   location: "Hyderabad, India",
-  tagline: "AI Systems Engineer",
+  tagline: "AI Full-Stack Engineer",
   positioning:
     "I build the infrastructure other engineers reach for AI through — tool registries, MCP servers, retrieval architectures, and orchestration layers that hold up in production.",
   email: "shrimalinishka30@gmail.com",

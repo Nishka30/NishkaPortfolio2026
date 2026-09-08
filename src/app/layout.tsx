@@ -24,7 +24,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nishka Shrimali — AI Systems Engineer",
+  title: "Nishka Shrimali — AI Full-Stack Engineer",
   description:
     "Nishka Shrimali builds agentic AI infrastructure: MCP tool orchestration, retrieval architecture, and production-grade LLM systems.",
   metadataBase: new URL(SITE_URL),
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   creator: profile.name,
   keywords: [
     "Nishka Shrimali",
-    "AI Systems Engineer",
+    "AI Full-Stack Engineer",
     "Agentic AI",
     "MCP",
     "Model Context Protocol",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "Prolifics",
   ],
   openGraph: {
-    title: "Nishka Shrimali — AI Systems Engineer",
+    title: "Nishka Shrimali — AI Full-Stack Engineer",
     description:
       "MCP tool orchestration, retrieval architecture, and production-grade LLM systems — not prompt wrappers.",
     type: "website",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nishka Shrimali — AI Systems Engineer",
+    title: "Nishka Shrimali — AI Full-Stack Engineer",
     description:
       "MCP tool orchestration, retrieval architecture, and production-grade LLM systems — not prompt wrappers.",
   },

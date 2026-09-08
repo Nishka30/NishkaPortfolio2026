@@ -18,7 +18,7 @@ const ENTRIES: Entry[] = [
   },
   {
     cmd: "whoami",
-    output: ["nishka — AI Systems Engineer", "Prolifics · Hyderabad, IN"],
+    output: ["nishka — AI Full-Stack Engineer", "Prolifics · Hyderabad, IN"],
   },
 ];
 

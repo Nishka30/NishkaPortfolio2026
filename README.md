@@ -2,7 +2,7 @@
 
 **Live:** [nishka-codes.vercel.app](https://nishka-codes.vercel.app/)
 
-Personal portfolio site, positioned around agentic AI systems engineering rather than general web dev: MCP tool orchestration, retrieval architecture, and production-grade agentic infrastructure. Built with Next.js (App Router), TypeScript, Tailwind CSS v4, and Framer Motion.
+Personal portfolio site, positioned as an AI full-stack engineer rather than general web dev: MCP tool orchestration, retrieval architecture, and production-grade agentic infrastructure. Built with Next.js (App Router), TypeScript, Tailwind CSS v4, and Framer Motion.
 
 ## Getting started
 
