@@ -38,7 +38,8 @@ export const metadata: Metadata = {
     "Model Context Protocol",
     "RAG",
     "LLM infrastructure",
-    "Prolifics",
+    "AI Voice Agents",
+    "Agentic Workflows",
   ],
   openGraph: {
     title: "Nishka Shrimali — AI Full-Stack Engineer",

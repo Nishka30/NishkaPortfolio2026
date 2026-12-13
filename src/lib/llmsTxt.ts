@@ -6,6 +6,11 @@
 import {
   profile,
   nowBuilding,
+  techcircle,
+  callScheduler,
+  trailMind,
+  freelance,
+  pepAward,
   aaf,
   prolifics,
   agenticPlatform,
@@ -51,7 +56,7 @@ build time, so it cannot drift out of sync with what the page renders.
 
 ## Now
 
-${nowBuilding.text}
+${nowBuilding.text} [${nowBuilding.status}]
 (last updated ${nowBuilding.updated})
 
 ## ${whatIDo.title}
@@ -64,6 +69,29 @@ Measured results, each one sourced from the work described further down:
 ${impactNumbers.map((n) => `- ${n.value} — ${n.label}. ${n.detail}.`).join("\n")}
 
 ## Flagship work
+
+### ${callScheduler.name} — ${callScheduler.subtitle}
+${callScheduler.eyebrow}. ${callScheduler.pitch}
+
+Call lifecycle: ${callScheduler.lifecycle.map((l) => l.label).join(" -> ")}
+
+What I owned:
+${bullets(callScheduler.contribution)}
+
+Tech: ${callScheduler.tech.join(", ")}
+Note: ${callScheduler.note}
+
+### ${trailMind.name} — ${trailMind.subtitle}
+${trailMind.eyebrow}. ${trailMind.pitch}
+
+Architecture: ${trailMind.stack.map((s) => `${s.label} (${s.detail})`).join("; ")}
+Flow: ${trailMind.flow.map((f) => f.label).join(" -> ")}
+
+What I owned:
+${bullets(trailMind.contribution)}
+
+Tech: ${trailMind.tech.join(", ")}
+Note: ${trailMind.note}
 
 ### ${aaf.name} (${aaf.shortName}) — ${aaf.subtitle}
 ${aaf.eyebrow}. ${aaf.pitch}
@@ -158,8 +186,13 @@ ${beyondRetrieval.closing}
 
 ## Experience
 
+### ${techcircle.role}, ${techcircle.company} (${techcircle.employmentType}) (${techcircle.period}, ${techcircle.location})
+${techcircle.summary}
+${techcircle.bullets.map((b) => `- ${b.title}: ${b.body}`).join("\n")}
+
 ### ${prolifics.role}, ${prolifics.company} (${prolifics.period}, ${prolifics.location})
 ${prolifics.bullets.map((b) => `- ${b.title}: ${b.body}`).join("\n")}
+- Recognition — ${pepAward.title} (${pepAward.period}): ${pepAward.detail}
 
 ### ${agenticPlatform.title} — ${agenticPlatform.subtitle}
 ${agenticPlatform.description}
@@ -174,11 +207,16 @@ ${priorExperience
   )
   .join("\n\n")}
 
+### ${freelance.label} (${freelance.context})
+${freelance.body}
+
 ## Skills
 
 ${skillGroups.map((g) => `- ${g.title}: ${g.items.join(", ")}`).join("\n")}
 
 ## Achievements
+
+- ${pepAward.title} (${pepAward.period}) — ${pepAward.detail}
 
 ${achievements.headlineStat}. ${achievements.headlineFollowUp}
 

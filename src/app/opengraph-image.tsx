@@ -73,7 +73,7 @@ export default function Image() {
             </div>
           </div>
           <div style={{ color: MUTED, fontSize: 22, display: "flex" }}>
-            {profile.title} @ Prolifics
+            {profile.title} @ {profile.company}
           </div>
         </div>
 

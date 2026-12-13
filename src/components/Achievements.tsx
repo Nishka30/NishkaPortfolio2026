@@ -1,5 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
-import { achievements } from "@/lib/content";
+import { ArrowUpRight, Award } from "lucide-react";
+import { achievements, pepAward } from "@/lib/content";
 import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 import { ContributionHeatmap } from "./achievements/ContributionHeatmap";
@@ -19,6 +19,21 @@ export function Achievements() {
   return (
     <section className="mx-auto max-w-6xl px-5 md:px-8 pb-16 md:pb-24">
       <SectionHeading eyebrow={achievements.eyebrow} title={achievements.title} />
+
+      <Reveal>
+        <div className="mb-6 rounded-xl border border-accent/30 bg-gradient-to-br from-accent/[0.07] to-transparent p-5 md:p-6 flex items-start gap-4">
+          <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-lg border border-accent/30 bg-accent/10 text-accent">
+            <Award size={18} aria-hidden />
+          </span>
+          <div>
+            <p className="font-mono-tag text-[11px] uppercase tracking-wide text-accent mb-1">
+              Individual recognition · {pepAward.period}
+            </p>
+            <h3 className="font-display text-lg md:text-xl font-semibold">{pepAward.title}</h3>
+            <p className="mt-1.5 text-sm text-muted leading-relaxed max-w-2xl">{pepAward.detail}</p>
+          </div>
+        </div>
+      </Reveal>
 
       <Reveal>
         <div className="mb-6 flex flex-wrap items-baseline gap-x-4 gap-y-1">

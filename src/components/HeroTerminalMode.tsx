@@ -60,7 +60,7 @@ export function HeroTerminalMode() {
         <span className="size-2.5 rounded-full bg-risk-high/70" />
         <span className="size-2.5 rounded-full bg-risk-medium/70" />
         <span className="size-2.5 rounded-full bg-risk-low/70" />
-        <span className="ml-2 font-mono-tag text-[11px] text-muted">nishka@prolifics ~</span>
+        <span className="ml-2 font-mono-tag text-[11px] text-muted">nishka@techcircle ~</span>
       </div>
       <div className="p-5 md:p-6 font-mono-tag text-sm leading-relaxed">
         <p className="text-accent mb-3">$ sentinel scan --self</p>

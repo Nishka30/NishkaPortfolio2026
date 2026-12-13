@@ -3,8 +3,8 @@
 
 export const profile = {
   name: "Nishka Shrimali",
-  title: "Associate Software Engineer",
-  company: "Prolifics Corporation Ltd.",
+  title: "Software Engineer",
+  company: "TechCircle Solutions",
   location: "Hyderabad, India",
   tagline: "AI Full-Stack Engineer",
   positioning:
@@ -124,8 +124,9 @@ export const educationSection = {
 };
 
 export const nowBuilding = {
-  text: "Currently building AI/Agentic AI systems focused on enterprise automation, including MCP-based tools, RAG, and intelligent data-quality/monitoring workflows.",
-  updated: "2026-09",
+  text: "Building a bidirectional Business WhatsApp ↔ Telegram automation with n8n and multi-agent orchestration.",
+  status: "In Progress",
+  updated: "2026-12",
 };
 
 export const aaf = {
@@ -260,16 +261,23 @@ export const aaf = {
   tech: ["Python", "FastAPI", "YAML-driven config", "MCP", "Bearer auth", "Health checks", "REST gateway"],
 };
 
+export const pepAward = {
+  title: "Prolifics Excellence in Performance (PEP) Award",
+  period: "Q2 FY 2026–27",
+  detail:
+    "Individual recognition for excellent overall performance, consistent delivery on client projects, and contributions to innovation initiatives.",
+};
+
 export const prolifics = {
   company: "Prolifics Corporation Ltd.",
   role: "Associate Software Engineer",
   location: "Hyderabad, India",
-  period: "Jul 2025 – Present",
+  period: "Jul 2025 – Nov 2026",
   bullets: [
     {
       title: "ITMS — logistics & transportation management platform",
-      body: "Developed and enhanced ITMS for Inter-Metro Freight, a U.S. freight carrier operating across the continental US, using ReactJS, C#, .NET Web APIs, and SQL. Improved UI responsiveness and reduced page load times by 40–50%. Implemented secure SSO authentication.",
-      tags: ["ReactJS", "C#", ".NET Web APIs", "SQL", "SSO"],
+      body: "Developed and enhanced ITMS for Inter-Metro Freight, a U.S. freight carrier operating across the continental US, using React and SQL. Improved UI responsiveness and reduced page load times by 40–50%, and implemented secure SSO authentication.",
+      tags: ["React", "SQL", "SSO"],
     },
     {
       title: "Data model & query optimization",
@@ -281,7 +289,112 @@ export const prolifics = {
       body: "Built a real-time communication and notification system using Node.js, Twilio, and webhook-driven workflows — secure calling and messaging between drivers, warehouses, and head office across 6+ US locations.",
       tags: ["Node.js", "Twilio", "Webhooks"],
     },
+    {
+      title: "Database-focused AI agent POCs",
+      body: "Built database-focused AI agent proofs of concept with Microsoft Agent Framework and LangChain — code-quality analysis, issue detection, and production-readiness assessment over real project data.",
+      tags: ["Microsoft Agent Framework", "LangChain", "Python"],
+    },
   ],
+};
+
+export const techcircle = {
+  company: "TechCircle Solutions",
+  role: "Software Engineer",
+  employmentType: "Contract",
+  location: "Remote",
+  period: "Dec 2026 – Present",
+  summary:
+    "Backend and integration work across two client-facing AI products — CallScheduler and TrailMind — plus ongoing maintenance of the client's CRM.",
+  bullets: [
+    {
+      title: "CallScheduler — AI calling & appointment scheduling",
+      body: "Lead queue processing and eligibility checks, authenticated call-status updates, Retell webhook-driven call lifecycle handling and reconciliation, timezone-aware scheduling, team-availability integration, CRM synchronization, and three configured inbound AI voice agents.",
+      tags: ["Retell", "AI Voice Agents", "Webhooks", "CRM Integration"],
+      href: "#callscheduler",
+    },
+    {
+      title: "TrailMind — offline-first field knowledge platform",
+      body: "GPS capture and location history, nearby-guide discovery, offline capture and sync of text/voice/photos/answers, SQLite + PostgreSQL + PostGIS integration, Sarvam AI transcription, Anthropic Claude structured extraction, knowledge-freshness and geographic-gap evaluation, question generation, guide assignment and human review.",
+      tags: ["React Native", "FastAPI", "PostGIS", "Sarvam AI", "Anthropic API"],
+      href: "#trailmind",
+    },
+    {
+      title: "Client CRM — maintenance & enhancements",
+      body: "Maintain and enhance the client's CRM: lead management, lead-status transitions, appointment workflows, and backend integrations that connect it to the calling and scheduling systems.",
+      tags: ["CRM", "Backend Integrations"],
+    },
+  ],
+};
+
+// Flagship case study — presented in Projects with an interactive call lifecycle.
+export const callScheduler = {
+  name: "CallScheduler",
+  subtitle: "AI calling & appointment scheduling",
+  eyebrow: "Built at TechCircle Solutions",
+  pitch:
+    "An AI-powered calling and appointment-scheduling platform wired into a client's CRM. Leads flow from the CRM through eligibility and queueing into AI voice calls, and Retell webhooks drive the call back to a reconciled, booked appointment.",
+  lifecycleHeading: "One lead, end to end",
+  lifecycle: [
+    { key: "lead", label: "CRM Lead", detail: "A lead record enters from the client CRM." },
+    { key: "eligibility", label: "Eligibility", detail: "Eligibility checks decide whether the lead can be called." },
+    { key: "queue", label: "Queue", detail: "Eligible leads are queued for calling." },
+    { key: "calling", label: "AI Calling", detail: "An inbound-configured AI voice agent handles the call." },
+    { key: "webhook", label: "Retell Webhooks", detail: "Retell webhooks report call progress and outcome in real time." },
+    { key: "reconcile", label: "Reconciliation", detail: "Call status is reconciled and written back to the CRM under auth." },
+    { key: "appointment", label: "Appointment", detail: "A timezone-aware appointment is booked against team availability." },
+  ],
+  contribution: [
+    "Lead queue processing and eligibility checks before a lead is ever dialed.",
+    "Authenticated call-status updates written back to the CRM.",
+    "Retell webhook-driven call lifecycle handling and reconciliation.",
+    "Timezone-aware appointment scheduling against team availability.",
+    "Team-availability integration and CRM record synchronization.",
+    "Configuration of three inbound AI voice agents.",
+  ],
+  tech: ["Retell", "AI Voice Agents", "Webhooks", "CRM Integration", "Timezone Scheduling"],
+  note: "The backend workflows and CRM integrations I owned — part of a client platform built with other contributors.",
+};
+
+// Flagship case study — presented in Projects with an interactive offline→sync flow.
+export const trailMind = {
+  name: "TrailMind",
+  subtitle: "Location-first field knowledge platform",
+  eyebrow: "Built at TechCircle Solutions",
+  pitch:
+    "A location-first field knowledge platform: an offline-first mobile app for capturing knowledge in the field, a FastAPI backend, and a React/TypeScript admin console. AI transcription and structured extraction turn raw field captures into reviewed, location-aware knowledge.",
+  stack: [
+    { key: "mobile", label: "Mobile app", detail: "Offline-first React Native / Expo" },
+    { key: "backend", label: "Backend", detail: "FastAPI · PostgreSQL · PostGIS" },
+    { key: "admin", label: "Admin console", detail: "React / TypeScript" },
+  ],
+  flowHeading: "Offline in the field, resolved on the server",
+  flow: [
+    { key: "capture", label: "Field Capture", zone: "offline", detail: "Text, voice, photos and guide answers captured in the field — fully offline." },
+    { key: "queue", label: "Offline Queue", zone: "offline", detail: "Captures are stored locally in SQLite while there's no connection." },
+    { key: "sync", label: "Sync", zone: "boundary", detail: "On reconnect, queued captures sync up to the FastAPI backend." },
+    { key: "transcription", label: "Transcription", zone: "online", detail: "Sarvam AI transcribes captured voice." },
+    { key: "extraction", label: "Structured Extraction", zone: "online", detail: "Anthropic Claude extracts structured knowledge from raw captures." },
+    { key: "evaluation", label: "Knowledge Evaluation", zone: "online", detail: "Freshness and geographic gaps are evaluated; contextual questions are generated." },
+    { key: "review", label: "Human Review", zone: "online", detail: "A guide is assigned and a human reviews before the knowledge is trusted." },
+  ],
+  contribution: [
+    "GPS capture and location history.",
+    "Nearby-guide discovery and geographic context resolution.",
+    "Offline capture and synchronization of text, voice, photographs and guide answers.",
+    "SQLite, PostgreSQL and PostGIS integration for local and geospatial data.",
+    "Sarvam AI transcription of captured voice.",
+    "Anthropic Claude structured extraction from raw captures.",
+    "Knowledge-freshness and geographic-gap evaluation.",
+    "Contextual question generation, guide assignment and human review.",
+  ],
+  tech: ["React Native (Expo)", "FastAPI", "React", "TypeScript", "SQLite", "PostgreSQL", "PostGIS", "Sarvam AI", "Anthropic API"],
+  note: "Key features I owned, within a platform built with other contributors — not sole authorship of the whole system.",
+};
+
+export const freelance = {
+  label: "Freelance",
+  context: "Fiverr · Upwork",
+  body: "4+ client projects delivered end to end for clients on Fiverr and Upwork.",
 };
 
 export const agenticPlatform = {
@@ -302,7 +415,7 @@ export const agenticPlatform = {
 export const priorExperience = [
   {
     company: "Future Byte Innovations",
-    role: "Frontend Intern",
+    role: "Full-Stack Intern",
     period: "Nov 2024 – Jun 2025",
     location: "Remote",
     body: "Full-stack Lead Management CRM (Next.js, Node.js, MongoDB, Google Maps API) — lead tracking, geolocation, real-time data. Optimized REST APIs, improving performance by 40% and reducing data retrieval latency by 30%. Built an AI-powered chatbot using OpenAI APIs for user interaction automation.",
@@ -313,8 +426,8 @@ export const priorExperience = [
     role: "SDE Intern",
     period: "Jun 2024 – Aug 2024",
     location: "Remote",
-    body: "Full-stack hotel management platform (ReactJS, Node.js, MongoDB) — role-based auth, room allocation, live booking tracking. Improved dashboard responsiveness by 40%.",
-    tags: ["ReactJS", "Node.js", "MongoDB"],
+    body: "Full-stack retail management application (React, Node.js, MongoDB) — role-based access and live operational dashboards for day-to-day retail operations.",
+    tags: ["React", "Node.js", "MongoDB"],
   },
 ];
 
@@ -498,17 +611,18 @@ export type SkillGroup = {
 };
 
 export const skillGroups: SkillGroup[] = [
-  { title: "Languages", items: ["JavaScript", "TypeScript", "Python", "C#", "Java", "SQL"] },
+  { title: "Languages", items: ["Python", "TypeScript", "JavaScript", "SQL", "Java", "C/C++"] },
   {
-    title: "AI & LLM Systems",
-    items: ["LangChain", "AutoGen", "Semantic Kernel", "MAF", "MCP / FastMCP", "RAG pipelines", "LLM integration", "Multi-agent systems", "LightGBM", "SHAP"],
+    title: "AI & Agentic Systems",
+    items: ["LLM Applications", "Agentic Workflows", "Multi-Agent Systems (A2A)", "MCP", "FastMCP", "RAG (BM25 · Vector · GraphRAG)", "Tool Calling", "AI Voice Agents", "Speech-to-Text"],
     emphasis: true,
   },
-  { title: "Frontend", items: ["Angular", "ReactJS", "Next.js", "Redux", "jQuery", "HTML5", "CSS3", "TailwindCSS", "TanStack Grid", "Flutter", "React Native (Expo)"] },
-  { title: "Backend & APIs", items: ["Node.js", "Express.js", ".NET Core / Web APIs", "C#", "FastAPI", "REST APIs", "Microservices", "OAuth2", "JWT", "Redis"] },
-  { title: "Databases & Data Engineering", items: ["PostgreSQL", "MySQL", "MongoDB", "Firebase", "Pinecone", "Dimensional Modeling", "Databricks"] },
-  { title: "Cloud & Dev Tools", items: ["Azure", "AWS", "Docker", "Kubernetes", "OpenShift", "Azure DevOps", "GitHub Actions", "Git", "Postman"] },
-  { title: "Domain", items: ["Healthcare / EMR Systems", "FHIR", "HL7"] },
+  { title: "LLM Frameworks & APIs", items: ["LangChain", "Microsoft Agent Framework", "Azure OpenAI", "OpenAI API", "Anthropic API", "Sarvam AI"] },
+  { title: "Backend & APIs", items: ["FastAPI", "Node.js", "Express.js", "REST APIs", "Webhooks", "Microservices", "OAuth 2.0", "JWT"] },
+  { title: "Frontend & Mobile", items: ["React", "Next.js", "Angular", "Redux", "Tailwind CSS", "React Native (Expo)", "HTML5", "CSS3"] },
+  { title: "Data & Databases", items: ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Neo4j", "Databricks", "Dimensional Modeling"] },
+  { title: "Machine Learning", items: ["scikit-learn", "LightGBM", "NumPy", "Pandas", "SHAP", "NetworkX", "ROC-AUC / PR-AUC"] },
+  { title: "Cloud & DevOps", items: ["Azure", "Docker", "Git", "GitHub Actions", "Azure DevOps", "CI/CD"] },
 ];
 
 export const achievements = {

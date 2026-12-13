@@ -11,7 +11,12 @@ export function NowBanner() {
         <span className="font-mono-tag text-[11px] uppercase tracking-wide text-accent shrink-0">
           Now
         </span>
-        <p className="text-sm text-muted leading-relaxed">{nowBuilding.text}</p>
+        <p className="text-sm text-muted leading-relaxed">
+          {nowBuilding.text}
+          <span className="font-mono-tag text-[10px] uppercase tracking-wide text-risk-medium border border-risk-medium/40 bg-risk-medium/10 rounded px-1.5 py-0.5 ml-2 align-middle whitespace-nowrap">
+            {nowBuilding.status}
+          </span>
+        </p>
         <span className="font-mono-tag text-[10px] text-muted/60 ml-auto shrink-0">
           updated {nowBuilding.updated}
         </span>

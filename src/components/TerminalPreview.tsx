@@ -18,7 +18,7 @@ const ENTRIES: Entry[] = [
   },
   {
     cmd: "whoami",
-    output: ["nishka — AI Full-Stack Engineer", "Prolifics · Hyderabad, IN"],
+    output: ["nishka — AI Full-Stack Engineer", "TechCircle · Hyderabad, IN"],
   },
 ];
 
@@ -84,7 +84,7 @@ export function TerminalPreview() {
         <span className="size-2.5 rounded-full bg-risk-high/70" />
         <span className="size-2.5 rounded-full bg-risk-medium/70" />
         <span className="size-2.5 rounded-full bg-risk-low/70" />
-        <span className="ml-2 font-mono-tag text-[11px] text-muted">nishka@prolifics ~</span>
+        <span className="ml-2 font-mono-tag text-[11px] text-muted">nishka@techcircle ~</span>
       </div>
       <div className="p-5 font-mono-tag text-[13px] leading-relaxed min-h-[172px]">
         <div className="flex gap-2">
